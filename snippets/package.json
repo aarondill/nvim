@@ -1,6 +1,4 @@
 {
-  "name": "my-snippets",
-  "version": "0.0.1",
   "contributes": {
     "snippets": [
       {
@@ -35,7 +33,15 @@
           "sh"
         ],
         "path": "./shellscript.jsonc"
+      },
+      {
+        "language": [
+          "rust"
+        ],
+        "path": "./rust.json"
       }
     ]
-  }
+  },
+  "name": "my-snippets",
+  "version": "0.0.1"
 }
