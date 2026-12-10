@@ -1,9 +1,7 @@
 return { ---@type vim.lsp.Config
   settings = {
     ["rust-analyzer"] = {
-      checkOnSave = {
-        command = "clippy",
-      },
+      checkOnSave = true,
       check = {
         command = "clippy", -- Use clippy to check the code
       },
